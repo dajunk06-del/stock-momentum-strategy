@@ -1,27 +1,27 @@
-## Stock momentum backtest (Feb 2001 - Oct 2026)
+## Stock momentum backtest (Feb 2001 - Nov 2026)
 
 |                      | Stock momentum + trend filter   | Stock momentum, no filter   | Sector momentum   | S&P 500 (SPY)   |
 |:---------------------|:--------------------------------|:----------------------------|:------------------|:----------------|
-| Annual return (CAGR) | 8.6%                            | 10.8%                       | 9.5%              | 8.8%            |
-| Volatility           | 16.3%                           | 21.6%                       | 14.4%             | 15.0%           |
-| Sharpe ratio         | 0.47                            | 0.49                        | 0.56              | 0.50            |
-| Max drawdown         | -28.2%                          | -56.4%                      | -39.2%            | -50.8%          |
-| $10,000 grows to     | $84,072                         | $140,607                    | $103,345          | $87,320         |
+| Annual return (CAGR) | 8.0%                            | 10.2%                       | 9.3%              | 8.6%            |
+| Volatility           | 16.5%                           | 21.7%                       | 14.4%             | 15.0%           |
+| Sharpe ratio         | 0.43                            | 0.46                        | 0.55              | 0.49            |
+| Max drawdown         | -37.7%                          | -56.4%                      | -39.2%            | -50.8%          |
+| $10,000 grows to     | $72,862                         | $121,859                    | $98,559           | $84,685         |
 
-Trend filter had the strategy in T-bills 25% of months. Price data was found for 72% of index members on average (the rest are mostly delisted companies Yahoo no longer carries).
+Trend filter had the strategy in T-bills 24% of months. Price data was found for 72% of index members on average (the rest are mostly delisted companies Yahoo no longer carries).
 
 ### Robustness: number of stocks held
 
 |                    | Annual return (CAGR)   |   Sharpe ratio | Max drawdown   |
 |:-------------------|:-----------------------|---------------:|:---------------|
-| Top 10, filter on  | 9.8%                   |           0.48 | -32.7%         |
-| Top 10, filter off | 12.1%                  |           0.5  | -58.4%         |
-| Top 20, filter on  | 8.6%                   |           0.47 | -28.2%         |
-| Top 20, filter off | 10.8%                  |           0.49 | -56.4%         |
-| Top 30, filter on  | 8.6%                   |           0.5  | -28.3%         |
-| Top 30, filter off | 10.8%                  |           0.52 | -55.2%         |
-| Top 50, filter on  | 8.7%                   |           0.57 | -26.7%         |
-| Top 50, filter off | 10.5%                  |           0.55 | -53.4%         |
+| Top 10, filter on  | 8.9%                   |           0.43 | -41.9%         |
+| Top 10, filter off | 11.2%                  |           0.46 | -58.4%         |
+| Top 20, filter on  | 8.0%                   |           0.43 | -37.7%         |
+| Top 20, filter off | 10.2%                  |           0.46 | -56.4%         |
+| Top 30, filter on  | 8.1%                   |           0.47 | -28.3%         |
+| Top 30, filter off | 10.3%                  |           0.49 | -55.2%         |
+| Top 50, filter on  | 8.3%                   |           0.53 | -26.7%         |
+| Top 50, filter off | 10.1%                  |           0.52 | -53.4%         |
 
 ### Year by year
 
@@ -52,4 +52,4 @@ Trend filter had the strategy in T-bills 25% of months. Price data was found for
 | 2023 | -6.5%                           | +11.0%                      | +14.3%            | +26.2%          |
 | 2024 | +29.4%                          | +29.4%                      | +16.2%            | +24.9%          |
 | 2025 | +7.0%                           | +15.6%                      | +9.9%             | +17.7%          |
-| 2026 | +0.1%                           | +29.6%                      | +36.3%            | +11.7%          |
+| 2026 | -13.2%                          | +12.4%                      | +30.0%            | +8.3%           |
